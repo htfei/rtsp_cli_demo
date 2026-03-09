@@ -1,0 +1,32 @@
+# 忽略文件
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 打包文件
+*.zip
+*.tar.gz
+*.rar
+
+# 编译产物
+__pycache__/
+*.pyc
+
+# 捕获文件
+*.pcapng
+
+# 资源文件（如果不需要上传）
+.resource/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
